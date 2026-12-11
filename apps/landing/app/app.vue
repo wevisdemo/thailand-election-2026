@@ -69,13 +69,13 @@ onMounted(async () => {
 	}, 300);
 
 	articleExtendedPieceList.value = await fetchWeVisPosts({
-		tagId: 147,
-		categoryId: 7,
+		tag: 'เลือกตั้ง-69',
+		category: 'articles',
 		limit: 10,
 	});
 	articleEtcSideStoryList.value = await fetchWeVisPosts({
-		tagId: 149,
-		categoryId: 7,
+		tag: 'กกต',
+		category: 'articles',
 		limit: 10,
 	});
 	calculateDaysLeft();

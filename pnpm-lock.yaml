@@ -123,10 +123,6 @@ importers:
       vue3-lottie:
         specifier: ^3.3.1
         version: 3.3.1(vue@3.5.25(typescript@5.9.3))
-    devDependencies:
-      wp-types:
-        specifier: ^4.69.0
-        version: 4.69.0
 
   apps/partymatch:
     dependencies:
@@ -11000,12 +10996,6 @@ packages:
       }
     engines: { node: '>=0.10.0' }
 
-  wp-types@4.69.0:
-    resolution:
-      {
-        integrity: sha512-2w0i2ygylpbYpqFskg1NlvH/1DM8thZuhxjihFRHdvjgFkmzJ2cHl2kq9cBnxYWHyLHzRiLI2TupKbq3yl2STQ==,
-      }
-
   wrap-ansi@7.0.0:
     resolution:
       {
@@ -18509,10 +18499,6 @@ snapshots:
       isexe: 3.1.1
 
   word-wrap@1.2.5: {}
-
-  wp-types@4.69.0:
-    dependencies:
-      typescript: 5.9.3
 
   wrap-ansi@7.0.0:
     dependencies:
